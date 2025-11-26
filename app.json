@@ -1,0 +1,38 @@
+{
+  "expo": {
+    "name": "4 Ristoranti",
+    "slug": "4 Ristoranti",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icona.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/icona.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/icona.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true,
+      "package": "com.serramarco04.quattroristoranti"
+    },
+    "web": {
+      "favicon": "./assets/icona.png"
+    },
+    "plugins": [
+      "expo-font"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "c1e80486-1083-46e2-aafb-1939d27dc5cd"
+      }
+    }
+  }
+}
