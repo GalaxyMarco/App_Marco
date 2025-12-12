@@ -1,7 +1,7 @@
 {
   "expo": {
     "name": "4 Ristoranti",
-    "slug": "4 Ristoranti",
+    "slug": "quattro-ristoranti",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icona.png",
@@ -33,6 +33,12 @@
       "eas": {
         "projectId": "c1e80486-1083-46e2-aafb-1939d27dc5cd"
       }
+    },
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/c1e80486-1083-46e2-aafb-1939d27dc5cd"
     }
   }
 }
